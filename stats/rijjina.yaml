@@ -1,19 +1,19 @@
 username: rijjina
-updatedAt: 2026-12-23T10:03:07.357Z
+updatedAt: 2026-12-23T12:28:43.295Z
 skills:
   lazy-code:
     count: 10
     lastUsed: 2026-12-22T03:07:07.012Z
 interventions:
-  sessions: 218
+  sessions: 219
   interrupt: 0
   toolReject: 0
   correction: 0
-prompts: 433
+prompts: 434
 tokens:
-  input: 25543743
-  output: 2052448
-  cacheRead: 760387660
+  input: 41855713
+  output: 2430740
+  cacheRead: 871856413
   cacheCreation: 459066
 daily:
   2026-10-02:
@@ -22,8 +22,8 @@ daily:
     promptTurns: 1
     durationMs: 218055
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 2200996
+    pricedRequests: 3
+    costMicros: 3093746
     cacheReadTokens: 7260
     cacheEligibleInputTokens: 146227
     priceVersion: litellm-2026-10-31-b264711
@@ -33,8 +33,8 @@ daily:
     promptTurns: 1
     durationMs: 213871
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 2475932
+    pricedRequests: 5
+    costMicros: 3551818
     cacheReadTokens: 7260
     cacheEligibleInputTokens: 161239
     priceVersion: litellm-2026-10-31-b264711
@@ -44,8 +44,8 @@ daily:
     promptTurns: 1
     durationMs: 492194
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 1158856
+    pricedRequests: 4
+    costMicros: 2317712
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -55,8 +55,8 @@ daily:
     promptTurns: 1
     durationMs: 1771
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 2534746
+    pricedRequests: 5
+    costMicros: 3780508
     cacheReadTokens: 7260
     cacheEligibleInputTokens: 64569
     priceVersion: litellm-2026-10-31-b264711
@@ -66,8 +66,8 @@ daily:
     promptTurns: 2
     durationMs: 180210
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 3140321
+    pricedRequests: 6
+    costMicros: 4513001
     cacheReadTokens: 14528
     cacheEligibleInputTokens: 123349
     priceVersion: litellm-2026-10-31-b264711
@@ -77,8 +77,8 @@ daily:
     promptTurns: 2
     durationMs: 675570
     sessionsCorrected: 0
-    pricedRequests: 12
-    costMicros: 1397290
+    pricedRequests: 24
+    costMicros: 2794580
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -88,8 +88,8 @@ daily:
     promptTurns: 2
     durationMs: 129339
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 696166
+    pricedRequests: 4
+    costMicros: 1392332
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -99,8 +99,8 @@ daily:
     promptTurns: 10
     durationMs: 371900
     sessionsCorrected: 0
-    pricedRequests: 446
-    costMicros: 17435062
+    pricedRequests: 448
+    costMicros: 17819316
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -110,8 +110,8 @@ daily:
     promptTurns: 7
     durationMs: 1899545
     sessionsCorrected: 0
-    pricedRequests: 66
-    costMicros: 2260093
+    pricedRequests: 69
+    costMicros: 2691813
     cacheReadTokens: 121769984
     cacheEligibleInputTokens: 123036076
     priceVersion: litellm-2026-10-31-b264711
@@ -119,12 +119,12 @@ daily:
     sessionsEnded: 7
     sessionsSucceeded: 7
     promptTurns: 73
-    durationMs: 13179054
+    durationMs: 13256085
     sessionsCorrected: 0
-    pricedRequests: 525
-    costMicros: 16734687
-    cacheReadTokens: 173798090
-    cacheEligibleInputTokens: 191166142
+    pricedRequests: 527
+    costMicros: 17132682
+    cacheReadTokens: 174027729
+    cacheEligibleInputTokens: 191626951
     priceVersion: litellm-2026-10-31-b264711
   2026-09-09:
     sessionsEnded: 0
@@ -132,8 +132,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 165
-    costMicros: 11564813
+    pricedRequests: 330
+    costMicros: 23129626
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -143,8 +143,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 5
-    costMicros: 521465
+    pricedRequests: 10
+    costMicros: 1042930
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -154,8 +154,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 99
-    costMicros: 7808689
+    pricedRequests: 198
+    costMicros: 15617378
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -165,8 +165,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 8
-    costMicros: 1126856
+    pricedRequests: 16
+    costMicros: 2253712
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -176,8 +176,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 744167
+    pricedRequests: 6
+    costMicros: 1488334
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -187,8 +187,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 874291
+    pricedRequests: 6
+    costMicros: 1748582
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -198,8 +198,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 797654
+    pricedRequests: 6
+    costMicros: 1595308
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -209,8 +209,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 824024
+    pricedRequests: 6
+    costMicros: 1648048
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -220,8 +220,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 831391
+    pricedRequests: 4
+    costMicros: 1662782
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -231,8 +231,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 834240
+    pricedRequests: 4
+    costMicros: 1668480
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -242,8 +242,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 837366
+    pricedRequests: 4
+    costMicros: 1674732
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -253,8 +253,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 920486
+    pricedRequests: 4
+    costMicros: 1840972
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -264,8 +264,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 879152
+    pricedRequests: 4
+    costMicros: 1758304
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -275,8 +275,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 898138
+    pricedRequests: 4
+    costMicros: 1796276
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -286,8 +286,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 5
-    costMicros: 5315442
+    pricedRequests: 10
+    costMicros: 10630884
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -297,8 +297,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 6
-    costMicros: 801848
+    pricedRequests: 12
+    costMicros: 1603696
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -308,8 +308,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 798748
+    pricedRequests: 4
+    costMicros: 1597496
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -319,8 +319,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 914600
+    pricedRequests: 8
+    costMicros: 1829200
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -330,8 +330,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 1336692
+    pricedRequests: 4
+    costMicros: 2673384
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -341,8 +341,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 1428204
+    pricedRequests: 4
+    costMicros: 2856408
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -352,8 +352,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 1631004
+    pricedRequests: 4
+    costMicros: 3262008
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -363,8 +363,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 393
-    costMicros: 34103006
+    pricedRequests: 786
+    costMicros: 68206012
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -374,8 +374,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 5
-    costMicros: 495754
+    pricedRequests: 10
+    costMicros: 991508
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -385,8 +385,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 468048
+    pricedRequests: 4
+    costMicros: 936096
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -396,8 +396,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 506962
+    pricedRequests: 4
+    costMicros: 1013924
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -407,8 +407,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 575004
+    pricedRequests: 8
+    costMicros: 1150008
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -418,8 +418,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 520433
+    pricedRequests: 4
+    costMicros: 1040866
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -429,8 +429,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 559545
+    pricedRequests: 4
+    costMicros: 1119090
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -440,8 +440,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 551992
+    pricedRequests: 4
+    costMicros: 1103984
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -451,8 +451,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 559812
+    pricedRequests: 4
+    costMicros: 1119624
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -462,8 +462,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 595704
+    pricedRequests: 4
+    costMicros: 1191408
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -473,8 +473,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 632552
+    pricedRequests: 4
+    costMicros: 1265104
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -484,8 +484,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 702736
+    pricedRequests: 4
+    costMicros: 1405472
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -495,8 +495,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 852799
+    pricedRequests: 8
+    costMicros: 1705598
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -506,8 +506,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 747664
+    pricedRequests: 4
+    costMicros: 1495328
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -517,8 +517,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 824851
+    pricedRequests: 4
+    costMicros: 1649702
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -528,8 +528,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 481287
+    pricedRequests: 6
+    costMicros: 962574
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -539,8 +539,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 3
-    costMicros: 515479
+    pricedRequests: 6
+    costMicros: 1030958
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -550,8 +550,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 16
-    costMicros: 1021429
+    pricedRequests: 32
+    costMicros: 2042858
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -561,8 +561,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 7
-    costMicros: 283619
+    pricedRequests: 14
+    costMicros: 567238
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -572,8 +572,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 192829
+    pricedRequests: 4
+    costMicros: 385658
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -583,8 +583,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 203587
+    pricedRequests: 4
+    costMicros: 407174
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -594,8 +594,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 271738
+    pricedRequests: 4
+    costMicros: 543476
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -605,8 +605,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 263393
+    pricedRequests: 4
+    costMicros: 526786
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -616,8 +616,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 310187
+    pricedRequests: 4
+    costMicros: 620374
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -627,8 +627,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 313840
+    pricedRequests: 4
+    costMicros: 627680
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -638,8 +638,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 335787
+    pricedRequests: 4
+    costMicros: 671574
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -649,8 +649,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 351058
+    pricedRequests: 4
+    costMicros: 702116
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -660,8 +660,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 340882
+    pricedRequests: 4
+    costMicros: 681764
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -671,8 +671,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 356586
+    pricedRequests: 4
+    costMicros: 713172
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -682,8 +682,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 446948
+    pricedRequests: 8
+    costMicros: 893896
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -693,8 +693,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 366126
+    pricedRequests: 4
+    costMicros: 732252
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -704,8 +704,8 @@ daily:
     promptTurns: 2
     durationMs: 98373
     sessionsCorrected: 0
-    pricedRequests: 120
-    costMicros: 15599049
+    pricedRequests: 122
+    costMicros: 15993269
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -715,8 +715,8 @@ daily:
     promptTurns: 2
     durationMs: 78926
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 400475
+    pricedRequests: 4
+    costMicros: 800950
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -726,8 +726,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 415653
+    pricedRequests: 4
+    costMicros: 831306
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -737,8 +737,8 @@ daily:
     promptTurns: 1
     durationMs: 5182
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 440718
+    pricedRequests: 4
+    costMicros: 881436
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -748,8 +748,8 @@ daily:
     promptTurns: 0
     durationMs: 5375
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 458460
+    pricedRequests: 4
+    costMicros: 916920
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -759,8 +759,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 476365
+    pricedRequests: 4
+    costMicros: 952730
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -770,8 +770,8 @@ daily:
     promptTurns: 1
     durationMs: 5868
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 478888
+    pricedRequests: 4
+    costMicros: 957776
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -781,8 +781,8 @@ daily:
     promptTurns: 14
     durationMs: 8193333
     sessionsCorrected: 0
-    pricedRequests: 520
-    costMicros: 9364489
+    pricedRequests: 522
+    costMicros: 9849236
     cacheReadTokens: 63626496
     cacheEligibleInputTokens: 64368149
     priceVersion: litellm-2026-10-31-b264711
@@ -792,8 +792,8 @@ daily:
     promptTurns: 17
     durationMs: 6369819
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 487276
+    pricedRequests: 4
+    costMicros: 974552
     cacheReadTokens: 97387264
     cacheEligibleInputTokens: 98745505
     priceVersion: litellm-2026-10-31-b264711
@@ -803,8 +803,8 @@ daily:
     promptTurns: 3
     durationMs: 794587
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 489884
+    pricedRequests: 4
+    costMicros: 979768
     cacheReadTokens: 8208640
     cacheEligibleInputTokens: 8374833
     priceVersion: litellm-2026-10-31-b264711
@@ -814,8 +814,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 492412
+    pricedRequests: 4
+    costMicros: 984824
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -825,8 +825,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 494981
+    pricedRequests: 4
+    costMicros: 989962
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -836,8 +836,8 @@ daily:
     promptTurns: 5
     durationMs: 151689
     sessionsCorrected: 0
-    pricedRequests: 85
-    costMicros: 7978910
+    pricedRequests: 87
+    costMicros: 8476493
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -847,8 +847,8 @@ daily:
     promptTurns: 6
     durationMs: 2158531
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 500149
+    pricedRequests: 4
+    costMicros: 1000298
     cacheReadTokens: 21152384
     cacheEligibleInputTokens: 21578385
     priceVersion: litellm-2026-10-31-b264711
@@ -858,8 +858,8 @@ daily:
     promptTurns: 5
     durationMs: 640517
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 502907
+    pricedRequests: 4
+    costMicros: 1005814
     cacheReadTokens: 926976
     cacheEligibleInputTokens: 982929
     priceVersion: litellm-2026-10-31-b264711
@@ -869,8 +869,8 @@ daily:
     promptTurns: 8
     durationMs: 687421
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 509334
+    pricedRequests: 4
+    costMicros: 1018668
     cacheReadTokens: 2152064
     cacheEligibleInputTokens: 2330442
     priceVersion: litellm-2026-10-31-b264711
@@ -880,8 +880,8 @@ daily:
     promptTurns: 1
     durationMs: 5280
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 515074
+    pricedRequests: 4
+    costMicros: 1030148
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -891,8 +891,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 8
-    costMicros: 300578
+    pricedRequests: 16
+    costMicros: 601156
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -902,8 +902,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 142723
+    pricedRequests: 4
+    costMicros: 285446
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -913,8 +913,8 @@ daily:
     promptTurns: 1
     durationMs: 5574
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 157315
+    pricedRequests: 4
+    costMicros: 314630
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -924,8 +924,8 @@ daily:
     promptTurns: 16
     durationMs: 1818757
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 147613
+    pricedRequests: 4
+    costMicros: 295226
     cacheReadTokens: 17648128
     cacheEligibleInputTokens: 17994052
     priceVersion: litellm-2026-10-31-b264711
@@ -935,8 +935,8 @@ daily:
     promptTurns: 5
     durationMs: 416229
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 150387
+    pricedRequests: 4
+    costMicros: 300774
     cacheReadTokens: 1904256
     cacheEligibleInputTokens: 2026008
     priceVersion: litellm-2026-10-31-b264711
@@ -946,8 +946,8 @@ daily:
     promptTurns: 37
     durationMs: 7750426
     sessionsCorrected: 0
-    pricedRequests: 138
-    costMicros: 8284290
+    pricedRequests: 140
+    costMicros: 8437300
     cacheReadTokens: 48633472
     cacheEligibleInputTokens: 49899299
     priceVersion: litellm-2026-10-31-b264711
@@ -957,8 +957,8 @@ daily:
     promptTurns: 11
     durationMs: 1227518
     sessionsCorrected: 0
-    pricedRequests: 12
-    costMicros: 2743740
+    pricedRequests: 14
+    costMicros: 2921274
     cacheReadTokens: 5396992
     cacheEligibleInputTokens: 5657366
     priceVersion: litellm-2026-10-31-b264711
@@ -968,8 +968,8 @@ daily:
     promptTurns: 0
     durationMs: 0
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 184806
+    pricedRequests: 4
+    costMicros: 369612
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -979,8 +979,8 @@ daily:
     promptTurns: 13
     durationMs: 3179916
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 203946
+    pricedRequests: 4
+    costMicros: 407892
     cacheReadTokens: 18693248
     cacheEligibleInputTokens: 18832937
     priceVersion: litellm-2026-10-31-b264711
@@ -990,8 +990,8 @@ daily:
     promptTurns: 23
     durationMs: 5405598
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 195023
+    pricedRequests: 4
+    costMicros: 390046
     cacheReadTokens: 19796143
     cacheEligibleInputTokens: 20156175
     priceVersion: litellm-2026-10-31-b264711
@@ -1001,8 +1001,8 @@ daily:
     promptTurns: 7
     durationMs: 1001553
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 220923
+    pricedRequests: 4
+    costMicros: 441846
     cacheReadTokens: 2309261
     cacheEligibleInputTokens: 2394913
     priceVersion: litellm-2026-10-31-b264711
@@ -1012,8 +1012,8 @@ daily:
     promptTurns: 1
     durationMs: 4921
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 287234
+    pricedRequests: 8
+    costMicros: 574468
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -1023,8 +1023,8 @@ daily:
     promptTurns: 1
     durationMs: 4494
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 245881
+    pricedRequests: 4
+    costMicros: 491762
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -1034,8 +1034,8 @@ daily:
     promptTurns: 1
     durationMs: 5089
     sessionsCorrected: 0
-    pricedRequests: 2
-    costMicros: 248310
+    pricedRequests: 4
+    costMicros: 496620
     cacheReadTokens: 0
     cacheEligibleInputTokens: 0
     priceVersion: litellm-2026-10-31-b264711
@@ -1045,8 +1045,8 @@ daily:
     promptTurns: 38
     durationMs: 14166372
     sessionsCorrected: 0
-    pricedRequests: 4
-    costMicros: 296894
+    pricedRequests: 8
+    costMicros: 593788
     cacheReadTokens: 131493184
     cacheEligibleInputTokens: 132516551
     priceVersion: litellm-2026-10-31-b264711
@@ -1056,21 +1056,33 @@ daily:
     promptTurns: 25
     durationMs: 4865059
     sessionsCorrected: 0
-    pricedRequests: 0
-    costMicros: 0
+    pricedRequests: 2
+    costMicros: 253990
     cacheReadTokens: 25454770
     cacheEligibleInputTokens: 25835323
+    priceVersion: litellm-2026-10-31-b264711
+  2026-12-23:
+    sessionsEnded: 0
+    sessionsSucceeded: 0
+    promptTurns: 0
+    durationMs: 0
+    sessionsCorrected: 0
+    pricedRequests: 2
+    costMicros: 265258
+    cacheReadTokens: 0
+    cacheEligibleInputTokens: 0
+    priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 199
+    sessions: 200
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 416
+  prompts: 417
   tokens:
-    input: 25543733
-    output: 1937346
-    cacheRead: 760351352
+    input: 41855703
+    output: 2315638
+    cacheRead: 871820105
     cacheCreation: 0
   daily:
     2026-11-15:
@@ -1079,8 +1091,8 @@ attended:
       promptTurns: 7
       durationMs: 236597
       sessionsCorrected: 0
-      pricedRequests: 446
-      costMicros: 17435062
+      pricedRequests: 448
+      costMicros: 17819316
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1090,8 +1102,8 @@ attended:
       promptTurns: 7
       durationMs: 1899545
       sessionsCorrected: 0
-      pricedRequests: 66
-      costMicros: 2260093
+      pricedRequests: 69
+      costMicros: 2691813
       cacheReadTokens: 121769984
       cacheEligibleInputTokens: 123036076
       priceVersion: litellm-2026-10-31-b264711
@@ -1099,12 +1111,12 @@ attended:
       sessionsEnded: 7
       sessionsSucceeded: 7
       promptTurns: 73
-      durationMs: 13179054
+      durationMs: 13256085
       sessionsCorrected: 0
-      pricedRequests: 525
-      costMicros: 16734687
-      cacheReadTokens: 173798090
-      cacheEligibleInputTokens: 191166142
+      pricedRequests: 527
+      costMicros: 17132682
+      cacheReadTokens: 174027729
+      cacheEligibleInputTokens: 191626951
       priceVersion: litellm-2026-10-31-b264711
     2026-09-09:
       sessionsEnded: 0
@@ -1112,8 +1124,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 165
-      costMicros: 11564813
+      pricedRequests: 330
+      costMicros: 23129626
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1123,8 +1135,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 5
-      costMicros: 521465
+      pricedRequests: 10
+      costMicros: 1042930
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1134,8 +1146,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 99
-      costMicros: 7808689
+      pricedRequests: 198
+      costMicros: 15617378
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1145,8 +1157,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 8
-      costMicros: 1126856
+      pricedRequests: 16
+      costMicros: 2253712
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1156,8 +1168,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 3
-      costMicros: 744167
+      pricedRequests: 6
+      costMicros: 1488334
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1167,8 +1179,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 3
-      costMicros: 874291
+      pricedRequests: 6
+      costMicros: 1748582
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1178,8 +1190,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 3
-      costMicros: 797654
+      pricedRequests: 6
+      costMicros: 1595308
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1189,8 +1201,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 3
-      costMicros: 824024
+      pricedRequests: 6
+      costMicros: 1648048
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1200,8 +1212,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 831391
+      pricedRequests: 4
+      costMicros: 1662782
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1211,8 +1223,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 834240
+      pricedRequests: 4
+      costMicros: 1668480
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1222,8 +1234,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 837366
+      pricedRequests: 4
+      costMicros: 1674732
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1233,8 +1245,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 920486
+      pricedRequests: 4
+      costMicros: 1840972
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1244,8 +1256,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 879152
+      pricedRequests: 4
+      costMicros: 1758304
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1255,8 +1267,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 898138
+      pricedRequests: 4
+      costMicros: 1796276
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1266,8 +1278,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 5
-      costMicros: 5315442
+      pricedRequests: 10
+      costMicros: 10630884
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1277,8 +1289,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 6
-      costMicros: 801848
+      pricedRequests: 12
+      costMicros: 1603696
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1288,8 +1300,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 798748
+      pricedRequests: 4
+      costMicros: 1597496
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1299,8 +1311,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 4
-      costMicros: 914600
+      pricedRequests: 8
+      costMicros: 1829200
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1310,8 +1322,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 1
-      costMicros: 892750
+      pricedRequests: 2
+      costMicros: 1785500
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1321,8 +1333,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1075886
+      pricedRequests: 4
+      costMicros: 2151772
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1332,8 +1344,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1158856
+      pricedRequests: 4
+      costMicros: 2317712
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1343,8 +1355,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1245762
+      pricedRequests: 4
+      costMicros: 2491524
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1354,8 +1366,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1336692
+      pricedRequests: 4
+      costMicros: 2673384
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1365,8 +1377,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1428204
+      pricedRequests: 4
+      costMicros: 2856408
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1376,8 +1388,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1372680
+      pricedRequests: 4
+      costMicros: 2745360
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1387,8 +1399,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 1631004
+      pricedRequests: 4
+      costMicros: 3262008
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1398,8 +1410,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 393
-      costMicros: 34103006
+      pricedRequests: 786
+      costMicros: 68206012
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1409,8 +1421,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 12
-      costMicros: 1397290
+      pricedRequests: 24
+      costMicros: 2794580
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1420,8 +1432,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 5
-      costMicros: 495754
+      pricedRequests: 10
+      costMicros: 991508
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1431,8 +1443,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 468048
+      pricedRequests: 4
+      costMicros: 936096
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1442,8 +1454,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 506962
+      pricedRequests: 4
+      costMicros: 1013924
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1453,8 +1465,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 4
-      costMicros: 575004
+      pricedRequests: 8
+      costMicros: 1150008
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1464,8 +1476,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 520433
+      pricedRequests: 4
+      costMicros: 1040866
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1475,8 +1487,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 559545
+      pricedRequests: 4
+      costMicros: 1119090
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1486,8 +1498,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 551992
+      pricedRequests: 4
+      costMicros: 1103984
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1497,8 +1509,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 559812
+      pricedRequests: 4
+      costMicros: 1119624
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1508,8 +1520,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 595704
+      pricedRequests: 4
+      costMicros: 1191408
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1519,8 +1531,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 632552
+      pricedRequests: 4
+      costMicros: 1265104
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1530,8 +1542,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 696166
+      pricedRequests: 4
+      costMicros: 1392332
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1541,8 +1553,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 702736
+      pricedRequests: 4
+      costMicros: 1405472
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1552,8 +1564,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 4
-      costMicros: 852799
+      pricedRequests: 8
+      costMicros: 1705598
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1563,8 +1575,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 747664
+      pricedRequests: 4
+      costMicros: 1495328
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1574,8 +1586,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 824851
+      pricedRequests: 4
+      costMicros: 1649702
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1585,8 +1597,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 3
-      costMicros: 481287
+      pricedRequests: 6
+      costMicros: 962574
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1596,8 +1608,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 3
-      costMicros: 515479
+      pricedRequests: 6
+      costMicros: 1030958
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1607,8 +1619,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 16
-      costMicros: 1021429
+      pricedRequests: 32
+      costMicros: 2042858
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1618,8 +1630,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 7
-      costMicros: 283619
+      pricedRequests: 14
+      costMicros: 567238
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1629,8 +1641,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 192829
+      pricedRequests: 4
+      costMicros: 385658
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1640,8 +1652,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 203587
+      pricedRequests: 4
+      costMicros: 407174
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1651,8 +1663,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 271738
+      pricedRequests: 4
+      costMicros: 543476
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1662,8 +1674,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 263393
+      pricedRequests: 4
+      costMicros: 526786
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1673,8 +1685,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 310187
+      pricedRequests: 4
+      costMicros: 620374
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1684,8 +1696,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 313840
+      pricedRequests: 4
+      costMicros: 627680
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1695,8 +1707,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 335787
+      pricedRequests: 4
+      costMicros: 671574
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1706,8 +1718,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 351058
+      pricedRequests: 4
+      costMicros: 702116
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1717,8 +1729,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 340882
+      pricedRequests: 4
+      costMicros: 681764
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1728,8 +1740,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 356586
+      pricedRequests: 4
+      costMicros: 713172
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1739,8 +1751,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 4
-      costMicros: 446948
+      pricedRequests: 8
+      costMicros: 893896
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1750,8 +1762,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 366126
+      pricedRequests: 4
+      costMicros: 732252
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1761,8 +1773,8 @@ attended:
       promptTurns: 2
       durationMs: 98373
       sessionsCorrected: 0
-      pricedRequests: 120
-      costMicros: 15599049
+      pricedRequests: 122
+      costMicros: 15993269
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1772,8 +1784,8 @@ attended:
       promptTurns: 2
       durationMs: 78926
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 400475
+      pricedRequests: 4
+      costMicros: 800950
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1783,8 +1795,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 415653
+      pricedRequests: 4
+      costMicros: 831306
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1794,8 +1806,8 @@ attended:
       promptTurns: 1
       durationMs: 5182
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 440718
+      pricedRequests: 4
+      costMicros: 881436
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1805,8 +1817,8 @@ attended:
       promptTurns: 0
       durationMs: 5375
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 458460
+      pricedRequests: 4
+      costMicros: 916920
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1816,8 +1828,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 476365
+      pricedRequests: 4
+      costMicros: 952730
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1827,8 +1839,8 @@ attended:
       promptTurns: 1
       durationMs: 5868
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 478888
+      pricedRequests: 4
+      costMicros: 957776
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1838,8 +1850,8 @@ attended:
       promptTurns: 14
       durationMs: 8193333
       sessionsCorrected: 0
-      pricedRequests: 520
-      costMicros: 9364489
+      pricedRequests: 522
+      costMicros: 9849236
       cacheReadTokens: 63626496
       cacheEligibleInputTokens: 64368149
       priceVersion: litellm-2026-10-31-b264711
@@ -1849,8 +1861,8 @@ attended:
       promptTurns: 17
       durationMs: 6369819
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 487276
+      pricedRequests: 4
+      costMicros: 974552
       cacheReadTokens: 97387264
       cacheEligibleInputTokens: 98745505
       priceVersion: litellm-2026-10-31-b264711
@@ -1860,8 +1872,8 @@ attended:
       promptTurns: 3
       durationMs: 794587
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 489884
+      pricedRequests: 4
+      costMicros: 979768
       cacheReadTokens: 8208640
       cacheEligibleInputTokens: 8374833
       priceVersion: litellm-2026-10-31-b264711
@@ -1871,8 +1883,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 492412
+      pricedRequests: 4
+      costMicros: 984824
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1882,8 +1894,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 494981
+      pricedRequests: 4
+      costMicros: 989962
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1893,8 +1905,8 @@ attended:
       promptTurns: 5
       durationMs: 151689
       sessionsCorrected: 0
-      pricedRequests: 85
-      costMicros: 7978910
+      pricedRequests: 87
+      costMicros: 8476493
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1904,8 +1916,8 @@ attended:
       promptTurns: 6
       durationMs: 2158531
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 500149
+      pricedRequests: 4
+      costMicros: 1000298
       cacheReadTokens: 21152384
       cacheEligibleInputTokens: 21578385
       priceVersion: litellm-2026-10-31-b264711
@@ -1915,8 +1927,8 @@ attended:
       promptTurns: 5
       durationMs: 640517
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 502907
+      pricedRequests: 4
+      costMicros: 1005814
       cacheReadTokens: 926976
       cacheEligibleInputTokens: 982929
       priceVersion: litellm-2026-10-31-b264711
@@ -1926,8 +1938,8 @@ attended:
       promptTurns: 8
       durationMs: 687421
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 509334
+      pricedRequests: 4
+      costMicros: 1018668
       cacheReadTokens: 2152064
       cacheEligibleInputTokens: 2330442
       priceVersion: litellm-2026-10-31-b264711
@@ -1937,8 +1949,8 @@ attended:
       promptTurns: 1
       durationMs: 5280
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 515074
+      pricedRequests: 4
+      costMicros: 1030148
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1948,8 +1960,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 8
-      costMicros: 300578
+      pricedRequests: 16
+      costMicros: 601156
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1959,8 +1971,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 142723
+      pricedRequests: 4
+      costMicros: 285446
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1970,8 +1982,8 @@ attended:
       promptTurns: 1
       durationMs: 5574
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 157315
+      pricedRequests: 4
+      costMicros: 314630
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -1981,8 +1993,8 @@ attended:
       promptTurns: 16
       durationMs: 1818757
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 147613
+      pricedRequests: 4
+      costMicros: 295226
       cacheReadTokens: 17648128
       cacheEligibleInputTokens: 17994052
       priceVersion: litellm-2026-10-31-b264711
@@ -1992,8 +2004,8 @@ attended:
       promptTurns: 5
       durationMs: 416229
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 150387
+      pricedRequests: 4
+      costMicros: 300774
       cacheReadTokens: 1904256
       cacheEligibleInputTokens: 2026008
       priceVersion: litellm-2026-10-31-b264711
@@ -2003,8 +2015,8 @@ attended:
       promptTurns: 37
       durationMs: 7750426
       sessionsCorrected: 0
-      pricedRequests: 138
-      costMicros: 8284290
+      pricedRequests: 140
+      costMicros: 8437300
       cacheReadTokens: 48633472
       cacheEligibleInputTokens: 49899299
       priceVersion: litellm-2026-10-31-b264711
@@ -2014,8 +2026,8 @@ attended:
       promptTurns: 11
       durationMs: 1227518
       sessionsCorrected: 0
-      pricedRequests: 12
-      costMicros: 2743740
+      pricedRequests: 14
+      costMicros: 2921274
       cacheReadTokens: 5396992
       cacheEligibleInputTokens: 5657366
       priceVersion: litellm-2026-10-31-b264711
@@ -2025,8 +2037,8 @@ attended:
       promptTurns: 0
       durationMs: 0
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 184806
+      pricedRequests: 4
+      costMicros: 369612
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -2036,8 +2048,8 @@ attended:
       promptTurns: 13
       durationMs: 3179916
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 203946
+      pricedRequests: 4
+      costMicros: 407892
       cacheReadTokens: 18693248
       cacheEligibleInputTokens: 18832937
       priceVersion: litellm-2026-10-31-b264711
@@ -2047,8 +2059,8 @@ attended:
       promptTurns: 23
       durationMs: 5405598
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 195023
+      pricedRequests: 4
+      costMicros: 390046
       cacheReadTokens: 19796143
       cacheEligibleInputTokens: 20156175
       priceVersion: litellm-2026-10-31-b264711
@@ -2058,8 +2070,8 @@ attended:
       promptTurns: 7
       durationMs: 1001553
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 220923
+      pricedRequests: 4
+      costMicros: 441846
       cacheReadTokens: 2309261
       cacheEligibleInputTokens: 2394913
       priceVersion: litellm-2026-10-31-b264711
@@ -2069,8 +2081,8 @@ attended:
       promptTurns: 1
       durationMs: 4921
       sessionsCorrected: 0
-      pricedRequests: 4
-      costMicros: 287234
+      pricedRequests: 8
+      costMicros: 574468
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -2080,8 +2092,8 @@ attended:
       promptTurns: 1
       durationMs: 4494
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 245881
+      pricedRequests: 4
+      costMicros: 491762
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -2091,8 +2103,8 @@ attended:
       promptTurns: 1
       durationMs: 5089
       sessionsCorrected: 0
-      pricedRequests: 2
-      costMicros: 248310
+      pricedRequests: 4
+      costMicros: 496620
       cacheReadTokens: 0
       cacheEligibleInputTokens: 0
       priceVersion: litellm-2026-10-31-b264711
@@ -2102,8 +2114,8 @@ attended:
       promptTurns: 38
       durationMs: 14166372
       sessionsCorrected: 0
-      pricedRequests: 4
-      costMicros: 296894
+      pricedRequests: 8
+      costMicros: 593788
       cacheReadTokens: 131493184
       cacheEligibleInputTokens: 132516551
       priceVersion: litellm-2026-10-31-b264711
@@ -2113,10 +2125,22 @@ attended:
       promptTurns: 25
       durationMs: 4865059
       sessionsCorrected: 0
-      pricedRequests: 0
-      costMicros: 0
+      pricedRequests: 2
+      costMicros: 253990
       cacheReadTokens: 25454770
       cacheEligibleInputTokens: 25835323
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-23:
+      sessionsEnded: 0
+      sessionsSucceeded: 0
+      promptTurns: 0
+      durationMs: 0
+      sessionsCorrected: 0
+      pricedRequests: 2
+      costMicros: 265258
+      cacheReadTokens: 0
+      cacheEligibleInputTokens: 0
+      priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
     none:
